@@ -1,0 +1,17 @@
+groups:
+  - name: demo-service
+    rules:
+      - alert: HighErrorRate
+        expr: |
+          (
+            sum(rate(http_requests_total{status=~"5.."}[1m]))
+            /
+            sum(rate(http_requests_total[1m]))
+          ) > 0.5
+          and
+          sum(rate(http_requests_total[1m])) > 1
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "5xx errors above 5% for 2min"
