@@ -14,4 +14,4 @@ groups:
         labels:
           severity: warning
         annotations:
-          summary: "5xx errors above 5% for 2min"
+          summary: "5xx errors above 50% for 2min"
