@@ -1,4 +1,5 @@
 # Service Metrics & Alerting
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A local monitoring lab for a small Python HTTP service using Prometheus, Grafana and Alertmanager. The idea was to understand what happens between an application exposing metrics and an alert actually reaching Alertmanager when the service starts failing.
 
